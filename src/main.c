@@ -1,8 +1,14 @@
-#include <SDL3/SDL.h>
-#include <SDL3/SDL_init.h>
-#include <SDL3/SDL_video.h>
+#include <ncurses.h>
 
 int main()
 {
-    SDL_Init(SDL_INIT_VIDEO/*, SDL_INIT_AUDIO*/);
+	initscr();
+    for (int i=0; i<10; i++) {
+    	printw("Hello World !!!");
+    }
+    refresh();
+    getch();
+    endwin();
+    return 0;
 }
+

@@ -10,7 +10,7 @@
 - C compiler.
 - ncurses dev library.
 
-Install ncurses using the appropriate command for your distribution:
+NCURSES is usually shipped with your installation. In case you don't have the library install using the appropriate command for your distribution:
 - Fedora:
 ```sudo dnf install ncurses-devel```
 - Debian / Ubuntu / Pop!_OS: 

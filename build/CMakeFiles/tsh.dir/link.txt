@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/tsh.dir/link.d CMakeFiles/tsh.dir/src/main.c.o -o tsh  -lncurses /usr/lib64/libtinfo.so

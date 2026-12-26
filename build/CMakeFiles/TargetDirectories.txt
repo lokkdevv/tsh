@@ -1,0 +1,3 @@
+/home/admin/Projects/tsh/build/CMakeFiles/tsh.dir
+/home/admin/Projects/tsh/build/CMakeFiles/edit_cache.dir
+/home/admin/Projects/tsh/build/CMakeFiles/rebuild_cache.dir
